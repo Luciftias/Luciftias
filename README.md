@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="profile banner" width="100%">
 </p>
 
-<h1 align="center">Hey, I'm Lucifer 👋</h1>
+<h1 align="center">Hey, I'm Lucifer</h1>
 
 <p align="center">
   <a href="https://github.com/Luciftias">
@@ -33,34 +33,34 @@ fn main() {
         focus:      "clean, scalable, efficient code for real business needs",
         loves:      ["systems internals", "reverse engineering", "forensic recovery"],
         journey:    "continuous learning + open-source contributions",
-        alter_ego:  "Bug Exorcist 🐛  —  \"Adiuro te, serpens antique...\"",
+        alter_ego:  "Bug Exorcist —  \"Adiuro te, serpens antique...\"",
         open_to:    ["collabs", "networking", "cutting-edge projects"],
     };
 }
 ```
 
-<p align="center">Hi there! 👋 &nbsp;I build impactful tech solutions &amp; exorcise legacy bugs.</p>
+<p align="center">Hi there! I build impactful tech solutions &amp; exorcise legacy bugs.</p>
 
 <table align="center">
   <tr>
-    <td>💻 <b>Tech</b></td>
+    <td><b>Tech</b></td>
     <td>Full-Stack Development &nbsp;|&nbsp; Robust Backend Architecture</td>
   </tr>
   <tr>
-    <td>🏆 <b>Focus</b></td>
+    <td><b>Focus</b></td>
     <td>Crafting clean, scalable, and efficient code for business needs</td>
   </tr>
   <tr>
-    <td>🌱 <b>Journey</b></td>
+    <td><b>Journey</b></td>
     <td>Dedicated to ongoing learning &amp; open-source contributions</td>
   </tr>
   <tr>
-    <td>🐛 <b>Bug Exorcist</b></td>
-    <td><i>"Adiuro te, serpens antique, per iudicem vivorum et mortuorum..."</i> ✝️</td>
+    <td><b>Bug Exorcist</b></td>
+    <td><i>"Adiuro te, serpens antique, per iudicem vivorum et mortuorum..."</i></td>
   </tr>
   <tr>
-    <td>👥 <b>Connect</b></td>
-    <td>Always open to collabs, networking &amp; cutting-edge projects 📧</td>
+    <td><b>Connect</b></td>
+    <td>Always open to collabs, networking &amp; cutting-edge projects</td>
   </tr>
 </table>
 
@@ -145,12 +145,12 @@ fn main() {
 
 <table align="center">
   <tr>
-    <td align="center">🛟</td>
-    <td><b>nvme-source-recovery</b> — read-only NTFS/NVMe source-code &amp; archive recovery · <code>$MFT</code> mining + USN journal + validated carving</td>
+    <td><b>nvme-source-recovery</b></td>
+    <td>read-only NTFS/NVMe source-code &amp; archive recovery · <code>$MFT</code> mining + USN journal + validated carving</td>
   </tr>
   <tr>
-    <td align="center">🛡️</td>
-    <td><b>BlueShield</b> — Windows 10/11 BSOD diagnostic &amp; recovery toolkit</td>
+    <td><b>BlueShield</b></td>
+    <td>Windows 10/11 BSOD diagnostic &amp; recovery toolkit</td>
   </tr>
 </table>
 
@@ -159,10 +159,10 @@ fn main() {
 <h2 align="center">⟡ &nbsp;Currently</h2>
 
 <table align="center">
-  <tr><td>🔭 <b>Working on</b></td><td>open-source dev tooling — forensic recovery &amp; system diagnostics</td></tr>
-  <tr><td>📚 <b>Learning</b></td><td>scalable backend architecture · clean code patterns · low-level internals</td></tr>
-  <tr><td>🤝 <b>Open to</b></td><td>collabs, networking &amp; cutting-edge projects</td></tr>
-  <tr><td>💬 <b>Ask me about</b></td><td>full-stack · backend architecture · debugging &amp; bug exorcism</td></tr>
+  <tr><td><b>Working on</b></td><td>open-source dev tooling — forensic recovery &amp; system diagnostics</td></tr>
+  <tr><td><b>Learning</b></td><td>scalable backend architecture · clean code patterns · low-level internals</td></tr>
+  <tr><td><b>Open to</b></td><td>collabs, networking &amp; cutting-edge projects</td></tr>
+  <tr><td><b>Ask me about</b></td><td>full-stack · backend architecture · debugging &amp; bug exorcism</td></tr>
 </table>
 
 ---
