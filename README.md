@@ -95,17 +95,17 @@ fn main() {
 <h2 align="center">⟡ &nbsp;Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Luciftias&show_icons=true&count_private=true&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117&include_all_commits=true&rank_icon=github" alt="stats">
+  <img height="170" src="https://gh-stats.work/API?username=Luciftias&show_icons=true&count_private=true&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117&include_all_commits=true&rank_icon=github" alt="stats">
   <img height="170" src="https://streak-stats.demolab.com/?user=Luciftias&hide_border=true&background=0D1117&stroke=21262D&ring=F2A33C&fire=F2A33C&currStreakLabel=F2A33C&sideLabels=c9d1d9&dates=8B949E&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak">
 </p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117" alt="top langs">
+  <img height="155" src="https://gh-stats.work/API/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117" alt="top langs">
   <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Luciftias&theme=github_dark" alt="productive time">
 </p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117&count_private=true&include_all_commits=true&custom_title=Top%20Languages%20(by%20Private%20Repos)&card_width=400" alt="top langs private">
+  <img height="155" src="https://gh-stats.work/API/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117&count_private=true&include_all_commits=true&custom_title=Top%20Languages%20(by%20Private%20Repos)&card_width=400" alt="top langs private">
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@ fn main() {
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Luciftias&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies">
+  <img src="https://github-trophies.devomb.com/?username=Luciftias&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies">
 </p>
 
 <!--
@@ -142,9 +142,9 @@ fn main() {
 
 <p align="center">
   <a href="https://github.com/Luciftias/nvme-source-recovery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luciftias&repo=nvme-source-recovery&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="nvme-source-recovery"></a>
+    <img src="https://gh-stats.work/API/pin/?username=Luciftias&repo=nvme-source-recovery&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="nvme-source-recovery"></a>
   <a href="https://github.com/scartheseller72-max/BlueShield">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=scartheseller72-max&repo=BlueShield&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="BlueShield"></a>
+    <img src="https://gh-stats.work/API/pin/?username=scartheseller72-max&repo=BlueShield&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="BlueShield"></a>
 </p>
 
 <table align="center">
