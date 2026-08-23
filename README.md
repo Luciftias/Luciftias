@@ -105,6 +105,10 @@ fn main() {
 </p>
 
 <p align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117&count_private=true&include_all_commits=true&custom_title=Top%20Languages%20(by%20Private%20Repos)&card_width=400" alt="top langs private">
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Luciftias&theme=github_dark" alt="repos per language" height="180">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Luciftias&theme=github_dark" alt="most committed language" height="180">
 </p>
