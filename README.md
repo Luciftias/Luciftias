@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Tumblr-36465D?style=for-the-badge&logo=tumblr&logoColor=white" alt="Tumblr"></a>
   <a href="https://github.com/Luciftias">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://komarev.com/ghpvc/?username=scartheseller72-max&label=Views&color=F2A33C&style=for-the-badge" alt="profile views">
+  <img src="https://komarev.com/ghpvc/?username=Luciftias&label=Views&color=F2A33C&style=for-the-badge" alt="profile views">
 </p>
 
 ---
@@ -95,22 +95,22 @@ fn main() {
 <h2 align="center">⟡ &nbsp;Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=scartheseller72-max&show_icons=true&count_private=true&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117&include_all_commits=true&rank_icon=github" alt="stats">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=scartheseller72-max&hide_border=true&background=0D1117&stroke=21262D&ring=F2A33C&fire=F2A33C&currStreakLabel=F2A33C&sideLabels=c9d1d9&dates=8B949E&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Luciftias&show_icons=true&count_private=true&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117&include_all_commits=true&rank_icon=github" alt="stats">
+  <img height="170" src="https://streak-stats.demolab.com/?user=Luciftias&hide_border=true&background=0D1117&stroke=21262D&ring=F2A33C&fire=F2A33C&currStreakLabel=F2A33C&sideLabels=c9d1d9&dates=8B949E&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak">
 </p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=scartheseller72-max&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117" alt="top langs">
-  <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=scartheseller72-max&theme=github_dark" alt="productive time">
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luciftias&layout=compact&langs_count=8&hide_border=true&title_color=F2A33C&text_color=c9d1d9&bg_color=0D1117" alt="top langs">
+  <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Luciftias&theme=github_dark" alt="productive time">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=scartheseller72-max&theme=github_dark" alt="repos per language" height="180">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=scartheseller72-max&theme=github_dark" alt="most committed language" height="180">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Luciftias&theme=github_dark" alt="repos per language" height="180">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Luciftias&theme=github_dark" alt="most committed language" height="180">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=scartheseller72-max&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=Luciftias&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies">
 </p>
 
 <!--
@@ -129,7 +129,7 @@ fn main() {
 -->
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=scartheseller72-max&bg_color=0D1117&color=F2A33C&line=F2A33C&point=5B8DB8&area=true&area_color=F2A33C&hide_border=true" alt="activity graph" width="98%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luciftias&bg_color=0D1117&color=F2A33C&line=F2A33C&point=5B8DB8&area=true&area_color=F2A33C&hide_border=true" alt="activity graph" width="98%">
 </p>
 
 ---
@@ -137,8 +137,8 @@ fn main() {
 <h2 align="center">⟡ &nbsp;Featured work</h2>
 
 <p align="center">
-  <a href="https://github.com/scartheseller72-max/nvme-source-recovery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=scartheseller72-max&repo=nvme-source-recovery&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="nvme-source-recovery"></a>
+  <a href="https://github.com/Luciftias/nvme-source-recovery">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luciftias&repo=nvme-source-recovery&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="nvme-source-recovery"></a>
   <a href="https://github.com/scartheseller72-max/BlueShield">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=scartheseller72-max&repo=BlueShield&hide_border=true&title_color=F2A33C&icon_color=5B8DB8&text_color=c9d1d9&bg_color=0D1117" alt="BlueShield"></a>
 </p>
@@ -171,8 +171,8 @@ fn main() {
   CONTRIBUTION SNAKE (ready to enable): uncomment after the "Generate Snake"
   workflow has run successfully (see the note in the Analytics section).
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scartheseller72-max/scartheseller72-max/output/github-snake-dark.svg">
-    <img alt="github-snake" src="https://raw.githubusercontent.com/scartheseller72-max/scartheseller72-max/output/github-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luciftias/Luciftias/output/github-snake-dark.svg">
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Luciftias/Luciftias/output/github-snake.svg" width="100%">
   </picture>
 -->
 
